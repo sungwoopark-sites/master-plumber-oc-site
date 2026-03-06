@@ -1,0 +1,61 @@
+{
+  "business_name": "Master Plumber OC",
+  "tagline": "Same day plumbing service covering the West Orange County area",
+  "phone": "(714) 499-4308",
+  "email": null,
+  "address": "8440 Cerritos Ave, Stanton, CA 90680",
+  "license": "CSLB #465809",
+  "hours": {
+    "monday_friday": "9am - 5pm",
+    "saturday": "Available",
+    "note": "Same day service available. Text for immediate attention."
+  },
+  "services": [
+    "Drain clearing and repair",
+    "Main line repair",
+    "Sewer repair",
+    "Drain hydro jetting",
+    "Clean-out installation",
+    "Real-time camera inspection",
+    "Leak detection",
+    "Slab leaks",
+    "General plumbing",
+    "Water heater replacement",
+    "Toilet repair and replacement"
+  ],
+  "service_areas": [
+    "Anaheim", "Brea", "Buena Park", "Costa Mesa", "Cypress",
+    "Fountain Valley", "Fullerton", "Garden Grove", "Huntington Beach",
+    "Irvine", "La Habra", "La Palma", "Los Alamitos", "Midway City",
+    "Newport Beach", "Orange", "Placentia", "Rossmoor", "Santa Ana",
+    "Seal Beach", "Stanton", "Surfside", "Tustin", "Villa Park",
+    "Westminster", "Yorba Linda"
+  ],
+  "about_text": "Licensed, bonded, and insured plumbers who have undergone extensive training. Committed to delivering fair and honest service.",
+  "why_choose": [
+    "Prompt and Professional Service",
+    "Experienced Technicians",
+    "Quality Workmanship",
+    "Transparent Pricing: We provide upfront pricing with no hidden fees"
+  ],
+  "special_offers": [
+    "Senior and veteran discounts available",
+    "Major credit cards accepted",
+    "Payment plans available (no interest, no credit check)"
+  ],
+  "testimonials": [],
+  "team_members": [],
+  "social_links": {},
+  "brand_colors": {
+    "primary": "#1a3a6b",
+    "secondary": "#e85d14"
+  },
+  "images_downloaded": [
+    "assets/images/mp-logo.webp",
+    "assets/images/drain.webp",
+    "assets/images/map.webp",
+    "assets/images/payments.webp",
+    "assets/images/tools.webp",
+    "assets/images/water-heater.webp"
+  ]
+}
